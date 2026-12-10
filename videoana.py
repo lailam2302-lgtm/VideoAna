@@ -1,14 +1,4 @@
-# This program enables teachers to implement active learning (AL) by helping them to grade student-created screencasts (SCSs). 
-# The program uses computer vision to extract important keywords from the SCSs based on the teacher's requirements. 
-# The teacher defines his/her requirements in a simple text file. The program reports its findings in a log file in text format.
-#
-# The program was developed by Dr. Adam Wong at PolyU SPEED with the assistance from research assistant Mr. Kia Tsang.
 
-# Adam 2024 Feb - Show only the first occurrence of a target
-# Adam 2024 Oct - Read source_videos_path from config file
-
-#### ===== IMPORT PACKAGES =====
-#### s
 import os, sys
 import pytesseract
 from target_criteria import TargetCriteria
