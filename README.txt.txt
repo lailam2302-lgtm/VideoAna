@@ -1,0 +1,2 @@
+This project was developed by Dr Adam Wong with the assistance from IW St CHAU Wai Hung as an IS project submitted in Apr 2024.
+The submitted files, with examples, were stored in EXTREME SSD under the name SGV OCR AI Assisted Marking by Kia + CHOW Wai Hung 2024.
